@@ -1,0 +1,23 @@
+{
+  "title": "FORM-21081 (Part 2): Categorical Incompleteness of $\\mathbf{SH}$-$\\mathbf{Sob}$ and Property $M$ for $H^D, H^R$",
+  "description": "This directory contains a self-contained, zero-import pure Lean 4 (v4.36.0) formalization addressing previously unresolved open questions from:",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2109.11299",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

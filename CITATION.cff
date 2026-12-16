@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "FORM-21081 (Part 2): Categorical Incompleteness of $\mathbf{SH}$-$\mathbf{Sob}$ and Property $M$ for $H^D, H^R$"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/super-h-sober-questions-1-6-1-7-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-16"

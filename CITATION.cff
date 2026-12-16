@@ -7,4 +7,9 @@ authors:
 repository-code: "https://github.com/sntntHb/super-h-sober-questions-1-6-1-7-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25264748"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25264748"
+    description: "Zenodo archived release"
 date-released: "2026-12-16"
